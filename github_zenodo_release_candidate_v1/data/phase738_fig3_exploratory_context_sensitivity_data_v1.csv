@@ -1,0 +1,27 @@
+﻿candidate_id,doi,context_id,target_arm,reference_arm,target_pce,reference_pce,delta_pce,statistic_type,scan_direction,dose_or_concentration,evidence_locator,context_label
+P654-022,10.1016/j.cej.2021.129247,ETL_HTL_table_ZnO_spiro_vs_ZnO_PM6,ZnO-PM6,ZnO-spiro-OMeTAD,13.97,11.76,2.210000000000001,table_mean_plus_minus_sd,,,main p7 Table 1,P654-022 | ETL_HTL_table_ZnO_spiro_vs_ZnO_PM6
+P654-022,10.1016/j.cej.2021.129247,ETL_HTL_table_MgZnO_PM6_vs_ZnO_spiro,Mg0.1Zn0.9O-PM6,ZnO-spiro-OMeTAD,14.69,11.76,2.93,table_mean_plus_minus_sd,,,main p7 Table 1,P654-022 | ETL_HTL_table_MgZnO_PM6_vs_ZnO_spiro
+P654-022,10.1016/j.cej.2021.129247,optimized_bilayer_ETL_PM6_vs_ZnO_spiro,ZnO/Mg0.1Zn0.9O-PM6,ZnO-spiro-OMeTAD,15.78,11.76,4.02,table_mean_plus_minus_sd,,,main p7 Table 1; main p5 results,P654-022 | optimized_bilayer_ETL_PM6_vs_ZnO_spiro
+P654-007,10.3390/nano10050962,PED_scan_forward,m-TiO2/PED,m-TiO2 without PED,5.93,2.62,3.31,single_device_table_value,forward,,main p6 Table 1,P654-007 | PED_scan_forward
+P654-007,10.3390/nano10050962,PED_scan_reverse,m-TiO2/PED,m-TiO2 without PED,6.39,3.04,3.35,single_device_table_value,reverse,,main p6 Table 1,P654-007 | PED_scan_reverse
+P654-018,10.1016/j.cej.2020.124903,ETL_champion_main,SnO2-ETL CsPbIBr2 PSC,ZnO-ETL CsPbIBr2 PSC,10.81,9.7,1.1100000000000012,champion_main_text,,,main p3 abstract/conclusion and p6 best-device context,P654-018 | ETL_champion_main
+P654-018,10.1016/j.cej.2020.124903,ETL_average_SI,SnO2-ETL CsPbIBr2 PSC,ZnO-ETL CsPbIBr2 PSC,10.06,8.81,1.25,average_SI_Table_S2,,,SI Table S2,P654-018 | ETL_average_SI
+P654-018,10.1016/j.cej.2020.124903,ETL_champion_SI,SnO2-ETL CsPbIBr2 PSC,ZnO-ETL CsPbIBr2 PSC,10.81,9.7,1.1100000000000012,champion_SI_Table_S2,,,SI Table S2,P654-018 | ETL_champion_SI
+P654-023,10.1016/j.cej.2021.129931,additive_control_vs_TAA_0p1,TAA 0.1 mol%,control CsPbI2Br,15.87,13.68,2.1899999999999995,single_device_table_value,,TAA 0.1 mol%,main p5 Table 1; SI p2-p3,P654-023 | additive_control_vs_TAA_0p1
+P654-023,10.1016/j.cej.2021.129931,additive_control_vs_AA_0p1,AA 0.1 mol%,control CsPbI2Br,15.02,13.68,1.34,single_device_table_value,,AA 0.1 mol%,main p5 Table 1; SI p2-p3,P654-023 | additive_control_vs_AA_0p1
+P654-024,10.1016/j.solener.2021.04.053,MgAc_reference_vs_0p4_best,0.4% Mg(Ac)2,reference CsPbI2Br,13.08,10.84,2.24,best_single_device_table_value,,Mg(Ac)2 0.4%,main p5 Table 1,P654-024 | MgAc_reference_vs_0p4_best
+P654-024,10.1016/j.solener.2021.04.053,MgAc_reference_vs_0p4_average,0.4% Mg(Ac)2,reference CsPbI2Br,12.21,9.69,2.5200000000000014,average_plus_minus_sd,,Mg(Ac)2 0.4%,main p5 Table 1,P654-024 | MgAc_reference_vs_0p4_average
+P654-025,10.1016/j.cej.2021.130572,HEMA_pristine_vs_3mg_best,CsPbI2Br with HEMA 3 mg/mL,pristine CsPbI2Br without HEMA,16.13,14.1,2.03,best_single_device_value,,HEMA 3 mg/mL,main p5; SI Fig. S8/Table S2,P654-025 | HEMA_pristine_vs_3mg_best
+P654-026,10.1016/j.jpowsour.2022.231294,RD_optimized_mean_vs_control,optimized RD-CsPbI2Br,control CsPbI2Br,11.89,7.79,4.1000000000000005,mean_plus_minus_sd,,RD optimized at 300 C/6 min,main p7 Table 1; SI Tables S1-S2,P654-026 | RD_optimized_mean_vs_control
+P654-026,10.1016/j.jpowsour.2022.231294,Cs4PbBr6_RD_optimized_mean_vs_control,Cs4PbBr6-RD-CsPbI2Br,control CsPbI2Br,15.06,7.79,7.27,mean_plus_minus_sd,,optimized Cs4PbBr6 NC/RD context,main p7 Table 1; SI Fig. S8,P654-026 | Cs4PbBr6_RD_optimized_mean_vs_control
+P654-027,10.1016/j.jpcs.2022.110798,SBP_PF_control_vs_0p3_champion,SBP+PF6 0.3 mg/mL,control 0 mg/mL,13.2,11.09,2.1099999999999994,champion_single_device_value,reverse,0.3 mg/mL,main p6; SI Table S2,P654-027 | SBP_PF_control_vs_0p3_champion
+P654-027,10.1016/j.jpcs.2022.110798,SBP_PF_scan_sensitivity,SBP+PF6 0.3 mg/mL,control 0 mg/mL,13.2,11.1,2.1,champion_forward_reverse_table_context,reverse,0.3 mg/mL,SI Table S2,P654-027 | SBP_PF_scan_sensitivity
+P654-029,10.1016/j.nanoen.2022.107792,thiourea_control_vs_TU,TU,control,13.82,13.18,0.6400000000000006,champion_SI_Table_S3,,TU,SI Table S3,P654-029 | thiourea_control_vs_TU
+P654-029,10.1016/j.nanoen.2022.107792,thiourea_control_vs_ATU,ATU,control,14.01,13.18,0.8300000000000001,champion_SI_Table_S3,,ATU,SI Table S3,P654-029 | thiourea_control_vs_ATU
+P654-029,10.1016/j.nanoen.2022.107792,thiourea_control_vs_FATU,FATU,control,15.02,13.18,1.84,champion_SI_Table_S3,,FATU,SI Table S3,P654-029 | thiourea_control_vs_FATU
+P654-029,10.1016/j.nanoen.2022.107792,FADP_scan_sensitivity,FADP,control,16.74,13.18,3.5599999999999987,champion_forward_reverse_table,forward,FADP context,SI Table S5,P654-029 | FADP_scan_sensitivity
+P654-030,10.1016/j.mssp.2024.108134,DES_dose_0,0% DES,pristine/no DES,4.73,4.73,0.0,SI_Table_S1_single_value,,0% DES,SI Table S1,P654-030 | DES_dose_0
+P654-030,10.1016/j.mssp.2024.108134,DES_dose_1,1% DES,pristine/no DES,5.06,4.73,0.3299999999999992,SI_Table_S1_single_value,,1% DES,SI Table S1,P654-030 | DES_dose_1
+P654-030,10.1016/j.mssp.2024.108134,DES_dose_2,2% DES,pristine/no DES,7.04,4.73,2.31,SI_Table_S1_single_value,,2% DES,main Table 1; SI Table S1,P654-030 | DES_dose_2
+P654-030,10.1016/j.mssp.2024.108134,DES_dose_3,3% DES,pristine/no DES,5.62,4.73,0.8899999999999997,SI_Table_S1_single_value,,3% DES,SI Table S1,P654-030 | DES_dose_3
+P654-030,10.1016/j.mssp.2024.108134,DES_scan_sensitivity,2% DES,pristine/no DES,7.04,4.73,2.31,reverse_scan_main_table,reverse,2% DES,main Table 2; SI Fig. S3,P654-030 | DES_scan_sensitivity
