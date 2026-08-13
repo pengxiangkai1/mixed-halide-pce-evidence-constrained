@@ -1,0 +1,14 @@
+﻿{
+  "phase": 893,
+  "checks": [
+    {"check":"current_manuscript_present","expected":true,"observed":true,"status":"PASS"},
+    {"check":"author_metadata_present","expected":true,"observed":true,"status":"PASS"},
+    {"check":"cover_letter_present","expected":true,"observed":true,"status":"PASS"},
+    {"check":"data_code_statement_present","expected":true,"observed":true,"status":"PASS"},
+    {"check":"submission_checklist_present","expected":true,"observed":true,"status":"PASS"},
+    {"check":"figure7_present","expected":true,"observed":true,"status":"PASS"},
+    {"check":"old_study_included","expected":false,"observed":false,"status":"PASS"},
+    {"check":"final_submission_ready","expected":false,"observed":false,"status":"PASS"}
+  ],
+  "audit_passed":true
+}

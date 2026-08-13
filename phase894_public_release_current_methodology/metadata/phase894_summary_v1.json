@@ -1,0 +1,14 @@
+﻿{
+  "phase": 894,
+  "local_package": "submission/npj_computational_materials_current_methodology_phase892",
+  "local_package_internal_audit": "PASS",
+  "github_remote_verified": false,
+  "zenodo_remote_verified": false,
+  "old_38442_record_study_locally_excluded": true,
+  "upload_or_overwrite_executed": false,
+  "public_archive_claim_status": "pending_verification",
+  "final_submission_ready": false,
+  "primary_model_changed": false,
+  "model_training_executed": false,
+  "audit_passed": true
+}

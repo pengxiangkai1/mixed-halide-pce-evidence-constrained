@@ -1,0 +1,17 @@
+{
+  "phase": 770,
+  "priority1_context_rows": 26,
+  "priority1_context_doi_groups": 10,
+  "priority1_locked_development_rows": 37,
+  "random_row_mae": 1.1787205686764832,
+  "doi_grouped_mae": 1.3292121566391937,
+  "leakage_mae_gap_random_minus_grouped": -0.1504915879627102,
+  "priority3_external_rows": 4,
+  "abstention_retained_rows": 1,
+  "abstention_retained_mae": 0.6015257939557319,
+  "always_predict_mae": 0.9424098995112284,
+  "primary_model_changed": false,
+  "new_downloads": false,
+  "new_reviewer_cycle": false,
+  "audit_passed": true
+}

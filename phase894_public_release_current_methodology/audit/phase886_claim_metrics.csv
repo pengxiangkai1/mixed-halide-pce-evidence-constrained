@@ -1,0 +1,8 @@
+﻿"metric","value","denominator","status"
+"formal DOI pool","120","formal master pool","locked"
+"DOIs with high compression burden","23","55","phase879 descriptive"
+"DOIs with moderate compression burden","26","55","phase879 descriptive"
+"DOIs with low compression burden","6","55","phase879 descriptive"
+"unresolved high-priority context bindings","158","158","phase879 reconciliation"
+"direct PCE pair signals retained but not promoted","7","7","phase885 reconciliation"
+"new prediction-eligible records","0","7","phase885 reconciliation"

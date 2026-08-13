@@ -1,0 +1,23 @@
+﻿{
+  "phase": 887,
+  "figure": "Figure 7",
+  "classification": "RESULT",
+  "readiness": "RENDER_READY",
+  "rendered": true,
+  "inserted": false,
+  "execution_command": "python plot_phase887_figure7.py",
+  "execution_verified": true,
+  "visual_qa": {
+    "labels_readable": true,
+    "no_observed_clipping": true,
+    "panel_alignment": true,
+    "counts_visible": true,
+    "color_distinction": true,
+    "input_data_unchanged": true
+  },
+  "output_size_px": [2460, 1020],
+  "output_dpi": 300,
+  "output_sha256": "1A6FA68CFD5862FADC4153F73A9ED4D3C1D1019BE07FE0CD1FC2813E868F7F11",
+  "final_insertion_approval_required": true,
+  "audit_passed": true
+}

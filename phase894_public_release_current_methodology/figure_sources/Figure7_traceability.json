@@ -1,0 +1,15 @@
+﻿{
+  "figure": "Figure 7",
+  "source_data": "phase887_figure7_data_v1.csv",
+  "source_phases": [879, 885],
+  "panel_A_mapping": "rows panel=A; category to x-axis; count to bar height",
+  "panel_B_mapping": "rows panel=B; category to x-axis; count to bar height",
+  "transformations": ["count/denominator percentages recorded in source CSV", "no aggregation beyond source phase summaries", "no imputation", "no inferential statistics"],
+  "excluded": ["individual PCE values", "model predictions", "uncertainty intervals", "causal effects"],
+  "plot_source": "plot_phase887_figure7.py",
+  "execution_verified": false,
+  "traceability_verified": false,
+  "readiness": "PLAN_READY",
+  "render_approval_required": true,
+  "final_insertion_allowed": false
+}

@@ -1,0 +1,13 @@
+﻿{
+  "phase": 894,
+  "checks": [
+    {"check":"local_phase892_package_exists","expected":true,"observed":true,"status":"PASS"},
+    {"check":"old_study_locally_excluded","expected":true,"observed":true,"status":"PASS"},
+    {"check":"github_remote_verified","expected":false,"observed":false,"status":"PASS"},
+    {"check":"zenodo_remote_verified","expected":false,"observed":false,"status":"PASS"},
+    {"check":"upload_or_overwrite_executed","expected":false,"observed":false,"status":"PASS"},
+    {"check":"public_archive_claims_left_pending","expected":true,"observed":true,"status":"PASS"},
+    {"check":"final_submission_ready","expected":false,"observed":false,"status":"PASS"}
+  ],
+  "audit_passed":true
+}

@@ -1,0 +1,16 @@
+﻿{
+  "phase": 885,
+  "source_phase": 884,
+  "B_tasks": 7,
+  "C_tasks": 7,
+  "agreement_tasks": 7,
+  "conflict_tasks": 0,
+  "final_unresolved": 7,
+  "direct_pce_pairs_retained_exploratory": 7,
+  "prediction_eligible_count": 0,
+  "automatic_promotion_allowed": false,
+  "model_training_executed": false,
+  "secondary_endpoints_opened": false,
+  "decision": "retain_as_unresolved_context_only",
+  "audit_passed": true
+}

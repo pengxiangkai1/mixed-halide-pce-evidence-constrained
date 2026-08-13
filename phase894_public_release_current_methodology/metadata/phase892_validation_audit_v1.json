@@ -1,0 +1,18 @@
+﻿{
+  "phase": 892,
+  "checks": [
+    {"check":"package_root_exists","expected":true,"observed":true,"status":"PASS"},
+    {"check":"current_manuscript_present","expected":true,"observed":true,"status":"PASS"},
+    {"check":"figure7_present","expected":true,"observed":true,"status":"PASS"},
+    {"check":"figure_source_present","expected":true,"observed":true,"status":"PASS"},
+    {"check":"figure_rerendered_inside_package","expected":true,"observed":true,"status":"PASS"},
+    {"check":"old_38442_study_text_match","expected":0,"observed":0,"status":"PASS"},
+    {"check":"formal_doi_pool","expected":120,"observed":120,"status":"PASS"},
+    {"check":"locked_development_rows","expected":37,"observed":37,"status":"PASS"},
+    {"check":"locked_external_doi_groups","expected":4,"observed":4,"status":"PASS"},
+    {"check":"new_prediction_eligible_rows","expected":0,"observed":0,"status":"PASS"},
+    {"check":"model_training_executed","expected":false,"observed":false,"status":"PASS"}
+  ],
+  "audit_passed":true,
+  "package_status":"candidate_package_not_final_submission"
+}

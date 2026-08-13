@@ -1,0 +1,16 @@
+﻿{
+    "phase":  892,
+    "package_root":  "C:\\Users\\MSI-NB\\OneDrive\\Desktop\\perovskite-shift\\submission\\npj_computational_materials_current_methodology_phase892",
+    "file_count":  18,
+    "manuscript_count":  1,
+    "figure_count":  2,
+    "figure_source_count":  5,
+    "audit_file_count":  6,
+    "old_study_text_matches":  0,
+    "package_self_reproduced_figure":  true,
+    "rerender_sha256":  "1A6FA68CFD5862FADC4153F73A9ED4D3C1D1019BE07FE0CD1FC2813E868F7F11",
+    "model_changed":  false,
+    "model_training_executed":  false,
+    "status":  "candidate_package_not_final_submission",
+    "audit_passed":  true
+}

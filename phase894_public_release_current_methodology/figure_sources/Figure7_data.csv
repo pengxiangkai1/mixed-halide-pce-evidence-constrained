@@ -1,0 +1,6 @@
+﻿"panel","category","count","denominator","percent","source_phase","interpretation_status"
+"A","high compression burden",23,55,41.8182,"phase879","descriptive exploratory"
+"A","moderate compression burden",26,55,47.2727,"phase879","descriptive exploratory"
+"A","low compression burden",6,55,10.9091,"phase879","descriptive exploratory"
+"B","direct PCE pair signal retained",7,7,100.0,"phase885","exploratory context-only"
+"B","prediction-eligible after reconciliation",0,7,0.0,"phase885","locked boundary"

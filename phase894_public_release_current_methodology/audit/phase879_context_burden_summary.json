@@ -1,0 +1,22 @@
+{
+  "phase": 879,
+  "source_phase": 878,
+  "doi_groups": 55,
+  "evidence_windows": 158,
+  "direct_pce_values_retained": 280,
+  "doi_groups_with_multiple_evidence_windows": 34,
+  "doi_groups_with_multiple_direct_pce_values": 49,
+  "doi_groups_high_compression_burden": 23,
+  "doi_groups_moderate_compression_burden": 26,
+  "doi_groups_low_compression_burden": 6,
+  "resolved_context_bindings": 0,
+  "unresolved_context_bindings": 158,
+  "prediction_eligible_records": 0,
+  "mean_evidence_windows_per_doi": 2.873,
+  "median_evidence_windows_per_doi": 2,
+  "mean_direct_pce_values_per_doi": 5.091,
+  "median_direct_pce_values_per_doi": 4,
+  "new_model_training": false,
+  "outcome_driven_selection": false,
+  "audit_passed": true
+}
